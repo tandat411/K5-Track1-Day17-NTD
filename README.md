@@ -17,8 +17,6 @@
 
 ## 2. Problem Hypothesis Brief
 
-> *(Bản phân tích chi tiết 6 bước của Chặng 1 xem tại [data/chang1_tong_hop_nhom.md](data/chang1_tong_hop_nhom.md))*
-
 - **Đối tượng & Tình huống:** Sinh viên hoặc người đi làm, khi đang bận hay bị ngắt quãng (đang học, họp, làm việc), thường ghi vội các việc phát sinh vào bất cứ đâu tiện tay nhất (app ghi chú, chụp ảnh màn hình, giấy note, tin nhắn tự gửi).
 - **Giả thuyết vấn đề (Problem Hypothesis):** Dù đã ghi nhanh để khỏi quên lúc đó, họ vẫn gặp khó khăn trong việc tìm lại và theo dõi để hoàn thành công việc — dẫn đến mất thời gian lục tìm, bỏ sót việc hoặc trễ hạn.
 - **Hai nguyên nhân giả định cần kiểm chứng:**
@@ -32,8 +30,6 @@
 ---
 
 ## 3. Conversation Guide
-
-> *(Bản đầy đủ kèm bảng Big 3 và kịch bản xử lý tình huống xem tại [data/chang2_tong_hop_nhom.md](data/chang2_tong_hop_nhom.md))*
 
 - **Tiêu chí chọn người phỏng vấn:** Người trong **7 ngày gần đây** đã ghi nhanh ít nhất một việc cần làm khi đang bận (bằng app ghi chú, ảnh chụp, giấy note hoặc tin nhắn tự gửi) rồi sau đó phải tìm hoặc xem lại.
 - **Câu hỏi sàng lọc (Recruitment check):** *"Trong khoảng 7 ngày vừa rồi, có lần nào bạn đang bận việc khác mà phải ghi vội một việc cần làm ra đâu đó — như app ghi chú, chụp ảnh lại, tự nhắn tin cho mình hay viết giấy note — rồi sau đó cần tìm hoặc mở ra xem lại không?"*
@@ -84,16 +80,16 @@
 
 ## 5. Reflection
 
-<!-- Mỗi thành viên viết 3 câu ở Chặng 4 -->
-
 ### Mai Lâm Tấn Đạt — `2A202603645`
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   <!-- Để trống -->
+   - Câu hỏi về lần sử dụng gần nhất để lưu công việc (*"Lần gần nhất bạn sử dụng để lưu lại là lưu cái gì? Khi có công việc cần làm lưu trong đó..."*) cùng câu hỏi đào tiếp (*"Có trường hợp nào dù đã note lại mà vẫn quên không?"*) đã giúp bạn Đạt kể ra hai câu chuyện thực tế: một là ở nhà soạn danh sách đồ cần mua ăn lẩu trên app Ghi chú điện thoại, chụp màn hình gửi bạn bè rồi đến chỗ mua mở ra đối chiếu; hai là từng lưu mật khẩu email nhưng để lâu ngày không nhớ đã lưu ở điện thoại, máy tính hay tin nhắn, phải mất công cài lại mật khẩu mới. Suốt cuộc trò chuyện mình giữ đúng nguyên tắc không nhắc tới AI hay làm lộ hướng giải pháp của Case 5.
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   <!-- Để trống -->
+   - Đầu bản ghi âm chưa có lời xin phép ghi âm rõ ràng trước khi vào câu hỏi đầu tiên.
+   - Ngay sau câu 1 khi bạn được hỏi xác nhận *"có 1–2 lần trong 7 ngày qua"*, mình chưa hỏi đào ngay vào lần cụ thể đó mà lại chuyển sang hỏi thói quen chung (*"thường ghi bằng cách nào"*) và đặt tình huống giả định (*"khi đang bận... thì bạn sẽ làm gì?"*).
+   - Một vài chỗ mình còn lỡ gợi hướng hoặc tự kết luận hộ người trả lời, như gợi bối cảnh hội trường rồi tự nói tiếp *"chụp ảnh lại rồi sẽ về xem lại"*, hỏi câu đóng chọn tên ứng dụng (*"Sticky note hay là ghi chú?"*), và gợi sẵn ý ở câu hỏi hậu quả cuối buổi (*"nó chỉ mất thời gian thôi hay là..."*).
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   <!-- Để trống -->
+   - Bổ sung lời mở đầu xin phép ghi âm rõ ràng; ngay sau câu sàng lọc 7 ngày thì nối thẳng vào *"kể mình nghe về lần gần nhất đó"* thay vì hỏi chữ *"thường"* hay câu giả định *"sẽ làm gì"*; đổi các câu hỏi đóng sang câu mở trung tính, không mớm sẵn đáp án về hậu quả để người dùng tự kể; đồng thời thêm ý hỏi làm rõ xem nội dung ghi chú là việc cần làm có hạn chót hay thông tin cất giữ lâu ngày.
 
 ### Phạm Thị Hồng Ngọc — `2A202603602`
 
@@ -124,5 +120,5 @@
 | Ai dùng | AI đã giúp gì | Điểm sai / hời hợt của AI | Nhóm đã tự sửa thế nào |
 | :--- | :--- | :--- | :--- |
 | Nguyễn Trần Tú Trân (`2A202603603`) *(Antigravity)* | Hỗ trợ cấu trúc tài liệu Chặng 1–2, trích xuất ghi chép và câu nguyên văn từ bản bóc băng `2A202603603-recording.m4a` sang [2A202603603-notes.md](interview/2A202603603-notes.md), chỉ ra các câu hỏi dẫn dắt / hỏi ý tưởng trong hội thoại để rút kinh nghiệm Chặng 4. | Bản nháp đầu ở Chặng 1–2 của AI mặc định hẹp vào một số thiết bị/kênh cố định (*"app trên máy tính"*, *"giấy note"* hoặc Zalo) đưa thẳng vào câu hỏi phỏng vấn. | Sửa lại giả thuyết theo thảo luận thực tế của nhóm, đổi câu hỏi trong Conversation Guide sang dạng trung tính không mặc định thiết bị; tự nghe lại file ghi âm để kiểm chứng ghi chép và phần Reflection cá nhân. |
-| Mai Lâm Tấn Đạt (`2A202603645`) | | | |
+| Mai Lâm Tấn Đạt (`2A202603645`) *(Antigravity)* | Hỗ trợ tổng hợp bài làm nhóm ở Chặng 1 và Chặng 2, sắp xếp lại ghi chép phỏng vấn từ bản thô sang [2A202603645-notes.md](interview/2A202603645-notes.md), và hợp nhất nội dung các thành viên vào [README.md](README.md). | Ở bản nháp đầu cho mục 2 của README và file `2A202603645-notes.md`, AI bê nguyên nhiều bảng biểu dài dòng, dùng từ ngữ khuôn mẫu và tự sinh thêm nhiều mục đánh giá thừa không nằm trong yêu cầu khiến nội dung rối, khó theo dõi. | Trực tiếp rà soát và yêu cầu cắt bỏ các phần dư thừa, viết gọn lại mục 2 bằng ngôn ngữ đời thường dễ hiểu, và rút gọn file ghi chép phỏng vấn chỉ giữ đúng phần hỏi – đáp thực tế cùng bảng Interview Record khớp với file ghi âm gốc. |
 | Phạm Thị Hồng Ngọc (`2A202603602`) *(Antigravity)* | Chuyển bản ghi âm `2A202603602-recording.m4a` thành bản bóc băng nguyên văn [2A202603602-transcript.md](interview/2A202603602-transcript.md), rút gọn từ/câu thừa thành [2A202603602-notes.md](interview/2A202603602-notes.md), hỗ trợ tổng hợp bằng chứng vào mục 4–5 của README và thao tác đẩy bài lên nhánh `ngoc`. | AI từng tự động tạo luôn file notes cho thành viên khác (`2A202603645-notes.md`) dù chỉ yêu cầu làm phần của Ngọc; với bản ghi ngắn ~1 phút, AI dễ khái quát hóa mạnh cho Giả thuyết B nếu không kiểm soát. | Yêu cầu bỏ file notes tự tạo cho thành viên khác để giữ đúng phần việc của từng người; tự kiểm tra lại transcript/notes so với ghi âm gốc và điều chỉnh phần đối chiếu giả thuyết về mức thận trọng (ghi nhận tín hiệu trái chiều, chưa kết luận vội). |
