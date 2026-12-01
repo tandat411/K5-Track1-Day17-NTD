@@ -54,7 +54,7 @@
 | Thành viên phỏng vấn | Người được hỏi | Hành vi & Cách xoay xở thực tế | Khó khăn & Hậu quả ghi nhận |
 | :--- | :--- | :--- | :--- |
 | Mai Lâm Tấn Đạt (`2A202603645`)<br>[Ghi chép](interview/2A202603645-notes.md) · [Ghi âm](interview/2A202603645-recording.m4a) | Đạt | Dùng app Ghi chú điện thoại soạn đồ cần mua rồi chụp màn hình gửi bạn bè; chụp ảnh slide khi giảng nhanh; lưu mật khẩu vào note hoặc tin nhắn. | Việc ngắn hạn trong ngày tự nhớ mở ra xem, không quên. Nội dung lưu lâu ngày (mật khẩu email) thì quên đã lưu ở đâu (điện thoại, máy tính hay tin nhắn), mất thời gian tạo lại mật khẩu. |
-| Phạm Thị Hồng Ngọc (`2A202603602`) | | | |
+| Phạm Thị Hồng Ngọc (`2A202603602`)<br>[Ghi chép](interview/2A202603602-notes.md) · [Ghi âm](interview/2A202603602-recording.m4a) | Sinh viên (ẩn danh) | Phân tách ghi chú theo thiết bị và mức độ: cần nhanh thì ghi trên app Ghi chú điện thoại (như lịch học, có nhắc nhở); việc quan trọng hơn ghi trên Obsidian trên máy tính và phải tự mở ra xem. | Từng bị bỏ sót (*miss*) công việc dù đã ghi chú vì thi thoảng máy không hiện thông báo hoặc quên bật thông báo; ghi chú trên Obsidian (máy tính) không tự nhắc mà phải tự nhớ mở ra xem. |
 | Nguyễn Trần Tú Trân (`2A202603603`)<br>[Ghi chép](interview/2A202603603-notes.md) · [Ghi âm](interview/2A202603603-recording.m4a) | Vũ Gia Linh (lớp H201) | Chỉ dùng app Ghi chú mặc định trên iPhone (không dùng laptop), mở xem lại ngay trong ngày. Khi không đọc ra chữ viết tắt thì cố suy luận lại theo hoàn cảnh lúc ghi. | Thường ghi tắt bộc phát (*"nghĩ tới đâu ghi tới đó"*) nên nhiều lần mở lại không hiểu chính mình đã viết gì, tốn công cố nhớ lại hoặc không dịch ra được. |
 
 ### 4.2. Các Insight chính kèm bằng chứng nguyên văn
@@ -64,14 +64,15 @@
    - *Bằng chứng nguyên văn (Đạt — `2A202603645` phỏng vấn):* *"Mình đến đấy mình chỉ xem những cái nốt này mình cần mua những cái gì, thì nó sẽ dễ hơn là mình chỉ tự nhẩm trong đầu."*
 2. **Dù có mở lại ghi chú trong ngày, người dùng vẫn gặp rào cản vì thói quen ghi tắt vội vàng làm mất ngữ cảnh lúc đọc lại:** Tốc độ ghi nhanh theo dòng suy nghĩ khiến nội dung quá ngắn gọn/viết tắt, lúc mở ra không còn hiểu ý định ban đầu của chính mình.
    - *Bằng chứng nguyên văn (Linh — `2A202603603` phỏng vấn):* *"Có rất nhiều luôn. Tại mình ví dụ như ghi chú thì mình thường hay ghi tắt á. Nghĩ tới đâu thì ghi tới đó nên là lâu lâu mà mở ra thấy không biết là mình viết gì luôn."*
-3. **Rắc rối "không nhớ đã lưu ở đâu" xuất hiện rõ ở thông tin cất giữ lâu ngày bị phân tán nhiều nơi, hơn là ở việc cần làm hàng ngày:** Khi lưu thông tin qua điện thoại, máy tính và tin nhắn mà lâu ngày mới dùng tới, người dùng mất dấu nơi lưu và phải tốn công làm lại từ đầu.
+3. **Rắc rối "không nhớ đã lưu ở đâu" hoặc "bỏ sót việc" xuất hiện rõ khi ghi chú phân tán đa thiết bị (điện thoại – máy tính) và lệ thuộc vào thông báo nhắc nhở:** Khi lưu thông tin qua nhiều kênh/thiết bị, người dùng vừa dễ mất dấu nơi lưu lâu ngày (Đạt), vừa dễ bỏ sót việc nếu máy tính không tự nhắc hoặc điện thoại không hiện/quên bật thông báo (phỏng vấn của Ngọc).
    - *Bằng chứng nguyên văn (Đạt — `2A202603645` phỏng vấn):* *"không biết là mình lưu ở đâu, mình nốt nào, nốt bên điện thoại, máy tính hay là mình gửi cho ai, tin nhắn cho ai đấy... nếu mà hơi lâu quá thì không chắc được là mình đã ghi đâu."*
+   - *Bằng chứng nguyên văn (Sinh viên ẩn danh — `2A202603602` phỏng vấn):* *"Trên điện thoại thì có nhắc nhở mình. Còn trên máy tính thì mình vẫn phải mở ra để xem."* · *"Cũng có tại vì thi thoảng máy mình nó cũng không thông báo với cả hoặc là mình quên không bật thông báo chẳng hạn. Mình sẽ bị miss."*
 
 ### 4.3. Đối chiếu với giả thuyết ban đầu
 
-- **Được ủng hộ (làm rõ thêm nguyên nhân):** **Giả thuyết A** (khó khăn do ghi chú phi cấu trúc / phân tán) được ủng hộ qua hai tình huống thực tế: (1) ghi tắt tự phát khiến mở ra không đọc hiểu lại được nội dung (Linh), và (2) lưu rải rác qua nhiều kênh khiến lâu ngày không tìm lại được (Đạt).
-- **Bị bác bỏ / làm yếu đi:** **Giả thuyết B** (ghi xong bỏ quên không mở lại) không xảy ra ở cả 2 người được hỏi đối với các việc ngắn hạn trong ngày — họ đều chủ động mở lại app Ghi chú trên điện thoại trong ngày mà không cần thông báo nhắc tự động; giả định "dùng nhiều app ghi chú trên máy tính" cũng bị bác bỏ ở trường hợp của Linh (chỉ dùng iPhone Notes).
-- **Chưa rõ:** Khi không dịch được chữ viết tắt thì có dẫn tới trễ hạn hay hỏng việc quan trọng không, và với các đầu việc kéo dài nhiều ngày có hạn chót thì người dùng đang quản lý ở đâu *(chờ đối chiếu thêm lượt phỏng vấn còn lại của nhóm)*.
+- **Được ủng hộ (làm rõ thêm nguyên nhân):** **Giả thuyết A** (khó khăn do ghi chú phi cấu trúc / phân tán) được ủng hộ qua các tình huống thực tế: (1) ghi tắt tự phát khiến mở ra không đọc hiểu lại được nội dung (Linh), (2) lưu rải rác qua nhiều kênh khiến lâu ngày không tìm lại được (Đạt), và (3) phân tách ghi chú giữa app điện thoại với Obsidian trên máy tính (phỏng vấn của Ngọc).
+- **Có tín hiệu trái chiều (cần kiểm chứng thêm):** **Giả thuyết B** (ghi xong bỏ quên không mở lại / thiếu nhắc chủ động) không xảy ra ở Đạt và Linh với các việc ngắn hạn trong ngày trên điện thoại (họ tự mở lại xem); tuy nhiên ở lượt phỏng vấn của Ngọc, người dùng xác nhận từng bị *miss* việc đã ghi do điện thoại không thông báo hoặc quên bật thông báo, còn ghi chú trên máy tính (Obsidian) phải tự nhớ mở ra xem. Giả định "ai cũng dùng nhiều app trên máy tính" cũng không đúng với mọi người (Linh chỉ dùng iPhone Notes).
+- **Chưa rõ:** Mức độ hậu quả thực tế khi không dịch được chữ viết tắt (Linh) hoặc khi bị *miss* việc do không có thông báo (phỏng vấn của Ngọc) nghiêm trọng tới đâu, và với các đầu việc kéo dài nhiều ngày có hạn chót thì người dùng đang theo dõi ở đâu.
 
 ### 4.4. Ẩn số còn lại
 
@@ -97,11 +98,13 @@
 ### Phạm Thị Hồng Ngọc — `2A202603602`
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   <!-- Để trống -->
+   - Câu hỏi về lần ghi chú gần nhất (*"Lần gần đây nhất mà bạn ghi chú là cho những việc gì và bạn ghi chú bằng công cụ gì?"*) và câu hỏi về cơ chế nhắc nhở (*"ứng dụng mà bạn dùng để ghi chú đấy thì nó có thông báo nhắc nhở bạn luôn không hay là bạn phải tự nhớ để mở ra để xem thực hiện?"*) đã giúp khai thác rõ cách người dùng tách ghi chú theo thiết bị (ghi nhanh lịch học trên app điện thoại, việc quan trọng hơn ghi trên Obsidian ở máy tính) và việc từng bị bỏ sót (*miss*) do máy không báo hoặc quên bật thông báo. Xuyên suốt buổi phỏng vấn giữ đúng nguyên tắc không nhắc đến AI hay làm lộ solution Case 5.
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   <!-- Để trống -->
+   - Thời lượng phỏng vấn còn ngắn (~1 phút), trong bản ghi chưa có phần giới thiệu/xin phép ghi âm (consent) rõ ràng ngay đầu cuộc trò chuyện và chưa ghi nhận thông tin/bối cảnh cụ thể của người được hỏi.
+   - Một số câu hỏi còn ở dạng đóng có/không (*"có thường hay ghi chú... không hay là tự nhớ"*, *"có bị miss các thứ không?"*) thay vì yêu cầu kể lại từng bước của một tình huống cụ thể trong 7 ngày gần nhất.
+   - Khi người dùng nhắc tới hai tín hiệu quan trọng là dùng **Obsidian trên máy tính** (phải tự mở ra xem) và từng **bị miss việc**, mình kết thúc hơi sớm mà chưa đặt câu hỏi đào sâu (probe) xem lần bị miss gần nhất là việc gì và gây hậu quả cụ thể ra sao.
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   <!-- Để trống -->
+   - Chốt lại bước mở đầu luôn giới thiệu rõ mục đích và xin consent ghi âm trước khi vào câu hỏi, neo chặt vào *"một lần gần nhất trong 7 ngày qua"* thay vì hỏi thói quen chung chung, và bổ sung sẵn các câu probe theo sau khi người dùng nói *"bị miss"* hoặc *"phải tự mở ra xem"* để đào sâu hậu quả thật và cách họ xoay xở sau đó.
 
 ### Nguyễn Trần Tú Trân — `2A202603603`
 
@@ -122,4 +125,4 @@
 | :--- | :--- | :--- | :--- |
 | Nguyễn Trần Tú Trân (`2A202603603`) *(Antigravity)* | Hỗ trợ cấu trúc tài liệu Chặng 1–2, trích xuất ghi chép và câu nguyên văn từ bản bóc băng `2A202603603-recording.m4a` sang [2A202603603-notes.md](interview/2A202603603-notes.md), chỉ ra các câu hỏi dẫn dắt / hỏi ý tưởng trong hội thoại để rút kinh nghiệm Chặng 4. | Bản nháp đầu ở Chặng 1–2 của AI mặc định hẹp vào một số thiết bị/kênh cố định (*"app trên máy tính"*, *"giấy note"* hoặc Zalo) đưa thẳng vào câu hỏi phỏng vấn. | Sửa lại giả thuyết theo thảo luận thực tế của nhóm, đổi câu hỏi trong Conversation Guide sang dạng trung tính không mặc định thiết bị; tự nghe lại file ghi âm để kiểm chứng ghi chép và phần Reflection cá nhân. |
 | Mai Lâm Tấn Đạt (`2A202603645`) | | | |
-| Phạm Thị Hồng Ngọc (`2A202603602`) | | | |
+| Phạm Thị Hồng Ngọc (`2A202603602`) *(Antigravity)* | Chuyển bản ghi âm `2A202603602-recording.m4a` thành bản bóc băng nguyên văn [2A202603602-transcript.md](interview/2A202603602-transcript.md), rút gọn từ/câu thừa thành [2A202603602-notes.md](interview/2A202603602-notes.md), hỗ trợ tổng hợp bằng chứng vào mục 4–5 của README và thao tác đẩy bài lên nhánh `ngoc`. | AI từng tự động tạo luôn file notes cho thành viên khác (`2A202603645-notes.md`) dù chỉ yêu cầu làm phần của Ngọc; với bản ghi ngắn ~1 phút, AI dễ khái quát hóa mạnh cho Giả thuyết B nếu không kiểm soát. | Yêu cầu bỏ file notes tự tạo cho thành viên khác để giữ đúng phần việc của từng người; tự kiểm tra lại transcript/notes so với ghi âm gốc và điều chỉnh phần đối chiếu giả thuyết về mức thận trọng (ghi nhận tín hiệu trái chiều, chưa kết luận vội). |
